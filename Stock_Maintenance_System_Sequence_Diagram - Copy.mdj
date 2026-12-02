@@ -1,0 +1,1729 @@
+{
+  "_type": "Project",
+  "_id": "HQNEQd0HR3uIcUa9RC2uEw",
+  "name": "Stock Maintenance System Sequence Diagram",
+  "ownedElements": [
+    {
+      "_type": "UMLModel",
+      "_id": "KjsV6Ek6S12T3FsISjLM2g",
+      "_parent": {
+        "$ref": "HQNEQd0HR3uIcUa9RC2uEw"
+      },
+      "name": "Stock Maintenance System Model",
+      "ownedElements": [
+        {
+          "_type": "UMLActor",
+          "_id": "bmNFjWewQgaxNeTvcCBnZQ",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "StoreManager"
+        },
+        {
+          "_type": "UMLActor",
+          "_id": "YROFWBwrSbiZcoooZ3MOTQ",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "WarehouseManager"
+        },
+        {
+          "_type": "UMLActor",
+          "_id": "6vEBTgeTSXCyqfc0Rv/P+g",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Customer"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "m3YEi8x7SlG+ab1LfaY/kg",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Stock Maintenance System"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "KhrWDwFcQQam8jsstZqwbQ",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Database"
+        },
+        {
+          "_type": "UMLLifeline",
+          "_id": "ZIhavggRR1Wze4FCgu1/1g",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "StoreManager",
+          "represent": {
+            "$ref": "bmNFjWewQgaxNeTvcCBnZQ"
+          }
+        },
+        {
+          "_type": "UMLLifeline",
+          "_id": "Ub5ElH63SEG1vzWb76r9Zg",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "WarehouseManager",
+          "represent": {
+            "$ref": "YROFWBwrSbiZcoooZ3MOTQ"
+          }
+        },
+        {
+          "_type": "UMLLifeline",
+          "_id": "BsEohygFTqKImNtR5gqk1A",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Customer",
+          "represent": {
+            "$ref": "6vEBTgeTSXCyqfc0Rv/P+g"
+          }
+        },
+        {
+          "_type": "UMLLifeline",
+          "_id": "tGvztON0RD+3rXZ+ThH6cQ",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Stock Maintenance System",
+          "represent": {
+            "$ref": "m3YEi8x7SlG+ab1LfaY/kg"
+          }
+        },
+        {
+          "_type": "UMLLifeline",
+          "_id": "Lq5eZ7OcQbKXWJiyQrNPKw",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Database",
+          "represent": {
+            "$ref": "KhrWDwFcQQam8jsstZqwbQ"
+          }
+        },
+        {
+          "_type": "UMLMessage",
+          "_id": "NIjLAbNYQ4aVMs/CTjd9UQ",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Login / Authentication",
+          "source": {
+            "$ref": "ZIhavggRR1Wze4FCgu1/1g"
+          },
+          "target": {
+            "$ref": "tGvztON0RD+3rXZ+ThH6cQ"
+          },
+          "messageSort": "synchCall"
+        },
+        {
+          "_type": "UMLMessage",
+          "_id": "ZV22i2CHSKKIcpVrzZKtmw",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Verify credentials",
+          "source": {
+            "$ref": "tGvztON0RD+3rXZ+ThH6cQ"
+          },
+          "target": {
+            "$ref": "Lq5eZ7OcQbKXWJiyQrNPKw"
+          },
+          "messageSort": "synchCall"
+        },
+        {
+          "_type": "UMLMessage",
+          "_id": "z7ZKNY76SkShGSzE0Rz2Fg",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Return authentication status",
+          "source": {
+            "$ref": "Lq5eZ7OcQbKXWJiyQrNPKw"
+          },
+          "target": {
+            "$ref": "tGvztON0RD+3rXZ+ThH6cQ"
+          },
+          "messageSort": "reply"
+        },
+        {
+          "_type": "UMLMessage",
+          "_id": "rkssBYJrQUOWdtLK6EhCMg",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Display dashboard",
+          "source": {
+            "$ref": "tGvztON0RD+3rXZ+ThH6cQ"
+          },
+          "target": {
+            "$ref": "ZIhavggRR1Wze4FCgu1/1g"
+          },
+          "messageSort": "reply"
+        },
+        {
+          "_type": "UMLMessage",
+          "_id": "vii2naUjTN6PgoA2rRDHCg",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Process customer details",
+          "source": {
+            "$ref": "ZIhavggRR1Wze4FCgu1/1g"
+          },
+          "target": {
+            "$ref": "tGvztON0RD+3rXZ+ThH6cQ"
+          },
+          "messageSort": "synchCall"
+        },
+        {
+          "_type": "UMLMessage",
+          "_id": "S9B2gmSTSvidikpWQuC+fA",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Check customer details",
+          "source": {
+            "$ref": "ZIhavggRR1Wze4FCgu1/1g"
+          },
+          "target": {
+            "$ref": "tGvztON0RD+3rXZ+ThH6cQ"
+          },
+          "messageSort": "synchCall"
+        },
+        {
+          "_type": "UMLMessage",
+          "_id": "fyvhei0qSRGVet/qE7MmYg",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Verify customer information",
+          "source": {
+            "$ref": "tGvztON0RD+3rXZ+ThH6cQ"
+          },
+          "target": {
+            "$ref": "Lq5eZ7OcQbKXWJiyQrNPKw"
+          },
+          "messageSort": "synchCall"
+        },
+        {
+          "_type": "UMLMessage",
+          "_id": "rj0GLyVSR9eG8wEdqV7+TQ",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Return customer status",
+          "source": {
+            "$ref": "Lq5eZ7OcQbKXWJiyQrNPKw"
+          },
+          "target": {
+            "$ref": "tGvztON0RD+3rXZ+ThH6cQ"
+          },
+          "messageSort": "reply"
+        },
+        {
+          "_type": "UMLMessage",
+          "_id": "8PIfTp3NT9mPnxNkMhxSPQ",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Process product details",
+          "source": {
+            "$ref": "ZIhavggRR1Wze4FCgu1/1g"
+          },
+          "target": {
+            "$ref": "tGvztON0RD+3rXZ+ThH6cQ"
+          },
+          "messageSort": "synchCall"
+        },
+        {
+          "_type": "UMLMessage",
+          "_id": "HC21ougJTAWSngO8OZUfMw",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Check expiry date",
+          "source": {
+            "$ref": "ZIhavggRR1Wze4FCgu1/1g"
+          },
+          "target": {
+            "$ref": "tGvztON0RD+3rXZ+ThH6cQ"
+          },
+          "messageSort": "synchCall"
+        },
+        {
+          "_type": "UMLMessage",
+          "_id": "VhJ07of4QdmHTWayi8PcIA",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Validate product details",
+          "source": {
+            "$ref": "tGvztON0RD+3rXZ+ThH6cQ"
+          },
+          "target": {
+            "$ref": "Lq5eZ7OcQbKXWJiyQrNPKw"
+          },
+          "messageSort": "synchCall"
+        },
+        {
+          "_type": "UMLMessage",
+          "_id": "tKnZbUD8R4+t60z+K+39dQ",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Return product status",
+          "source": {
+            "$ref": "Lq5eZ7OcQbKXWJiyQrNPKw"
+          },
+          "target": {
+            "$ref": "tGvztON0RD+3rXZ+ThH6cQ"
+          },
+          "messageSort": "reply"
+        },
+        {
+          "_type": "UMLMessage",
+          "_id": "iyJsN/3NSuKQ2VjArrf9Cw",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Confirm product details",
+          "source": {
+            "$ref": "tGvztON0RD+3rXZ+ThH6cQ"
+          },
+          "target": {
+            "$ref": "ZIhavggRR1Wze4FCgu1/1g"
+          },
+          "messageSort": "reply"
+        },
+        {
+          "_type": "UMLMessage",
+          "_id": "vuu2UJcJR4iSGS4R7BDP+Q",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Browse catalog",
+          "source": {
+            "$ref": "BsEohygFTqKImNtR5gqk1A"
+          },
+          "target": {
+            "$ref": "tGvztON0RD+3rXZ+ThH6cQ"
+          },
+          "messageSort": "synchCall"
+        },
+        {
+          "_type": "UMLMessage",
+          "_id": "7hy7j04wTei2dHQ23Zzuzw",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Fetch available products",
+          "source": {
+            "$ref": "tGvztON0RD+3rXZ+ThH6cQ"
+          },
+          "target": {
+            "$ref": "Lq5eZ7OcQbKXWJiyQrNPKw"
+          },
+          "messageSort": "synchCall"
+        },
+        {
+          "_type": "UMLMessage",
+          "_id": "42Qhip0hSRWJop04lwBxbg",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Return product list",
+          "source": {
+            "$ref": "Lq5eZ7OcQbKXWJiyQrNPKw"
+          },
+          "target": {
+            "$ref": "tGvztON0RD+3rXZ+ThH6cQ"
+          },
+          "messageSort": "reply"
+        },
+        {
+          "_type": "UMLMessage",
+          "_id": "DUcNhDnISmuD9CNU8kCWeQ",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Provide shipping and payment details",
+          "source": {
+            "$ref": "BsEohygFTqKImNtR5gqk1A"
+          },
+          "target": {
+            "$ref": "tGvztON0RD+3rXZ+ThH6cQ"
+          },
+          "messageSort": "synchCall"
+        },
+        {
+          "_type": "UMLMessage",
+          "_id": "0LopOEO5Qgqba4/0Nr8bqw",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Save order details",
+          "source": {
+            "$ref": "tGvztON0RD+3rXZ+ThH6cQ"
+          },
+          "target": {
+            "$ref": "Lq5eZ7OcQbKXWJiyQrNPKw"
+          },
+          "messageSort": "synchCall"
+        },
+        {
+          "_type": "UMLMessage",
+          "_id": "Uu7G27VdT92OrY8LqktydA",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Confirm order",
+          "source": {
+            "$ref": "Lq5eZ7OcQbKXWJiyQrNPKw"
+          },
+          "target": {
+            "$ref": "tGvztON0RD+3rXZ+ThH6cQ"
+          },
+          "messageSort": "reply"
+        },
+        {
+          "_type": "UMLMessage",
+          "_id": "CCkaIcyFSuC5Q7GoR+sGEA",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Display order confirmation",
+          "source": {
+            "$ref": "tGvztON0RD+3rXZ+ThH6cQ"
+          },
+          "target": {
+            "$ref": "BsEohygFTqKImNtR5gqk1A"
+          },
+          "messageSort": "reply"
+        },
+        {
+          "_type": "UMLMessage",
+          "_id": "5HdhCsFhRfu/AGi58JGSEA",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Add to inventory",
+          "source": {
+            "$ref": "Ub5ElH63SEG1vzWb76r9Zg"
+          },
+          "target": {
+            "$ref": "tGvztON0RD+3rXZ+ThH6cQ"
+          },
+          "messageSort": "synchCall"
+        },
+        {
+          "_type": "UMLMessage",
+          "_id": "PTiE5T0LQh2D0gFQBccoyw",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Check flagged products",
+          "source": {
+            "$ref": "Ub5ElH63SEG1vzWb76r9Zg"
+          },
+          "target": {
+            "$ref": "tGvztON0RD+3rXZ+ThH6cQ"
+          },
+          "messageSort": "synchCall"
+        },
+        {
+          "_type": "UMLMessage",
+          "_id": "ugkfMwhOR3i8XPtXOMQVSA",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Update inventory / Delete expired products",
+          "source": {
+            "$ref": "tGvztON0RD+3rXZ+ThH6cQ"
+          },
+          "target": {
+            "$ref": "Lq5eZ7OcQbKXWJiyQrNPKw"
+          },
+          "messageSort": "synchCall"
+        },
+        {
+          "_type": "UMLMessage",
+          "_id": "TVLkWfiDRkmh+xIN2LBWCg",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Return update status",
+          "source": {
+            "$ref": "Lq5eZ7OcQbKXWJiyQrNPKw"
+          },
+          "target": {
+            "$ref": "tGvztON0RD+3rXZ+ThH6cQ"
+          },
+          "messageSort": "reply"
+        },
+        {
+          "_type": "UMLMessage",
+          "_id": "Oc2POkdmS5+VlwkztURtIQ",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Confirm changes",
+          "source": {
+            "$ref": "tGvztON0RD+3rXZ+ThH6cQ"
+          },
+          "target": {
+            "$ref": "Ub5ElH63SEG1vzWb76r9Zg"
+          },
+          "messageSort": "reply"
+        },
+        {
+          "_type": "UMLSequenceDiagram",
+          "_id": "fmG3vS/GRb6AwjsbyjkOaw",
+          "_parent": {
+            "$ref": "KjsV6Ek6S12T3FsISjLM2g"
+          },
+          "name": "Stock Maintenance System - Sequence Diagram",
+          "defaultDiagram": true,
+          "visible": true,
+          "ownedViews": [
+            {
+              "_type": "UMLLifelineView",
+              "_id": "M+QOX7fOT7avTE9QQDL5mw",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "ZIhavggRR1Wze4FCgu1/1g"
+              },
+              "left": 72,
+              "top": 18,
+              "width": 116,
+              "height": 1430,
+              "showName": true,
+              "subViews": [
+                {
+                  "_type": "LabelView",
+                  "_id": "l+qe3zpOSl+CbhN3iGOEPQ",
+                  "_parent": {
+                    "$ref": "M+QOX7fOT7avTE9QQDL5mw"
+                  },
+                  "left": 45,
+                  "top": 67,
+                  "width": 170,
+                  "height": 30,
+                  "font": "Arial;13;0",
+                  "text": "StoreManager"
+                }
+              ]
+            },
+            {
+              "_type": "UMLLifelineView",
+              "_id": "a9Tsqm6KTqSiziCvw6t6zg",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "Ub5ElH63SEG1vzWb76r9Zg"
+              },
+              "left": 297,
+              "top": 18,
+              "width": 116,
+              "height": 1430,
+              "showName": true,
+              "subViews": [
+                {
+                  "_type": "LabelView",
+                  "_id": "AwDJt68DSfWq+A+hO7gtAA",
+                  "_parent": {
+                    "$ref": "a9Tsqm6KTqSiziCvw6t6zg"
+                  },
+                  "left": 270,
+                  "top": 67,
+                  "width": 170,
+                  "height": 30,
+                  "font": "Arial;13;0",
+                  "text": "WarehouseManager"
+                }
+              ]
+            },
+            {
+              "_type": "UMLLifelineView",
+              "_id": "Aq0Ca5mxRsqjNSQXnzI9Cw",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "BsEohygFTqKImNtR5gqk1A"
+              },
+              "left": 522,
+              "top": 18,
+              "width": 116,
+              "height": 1430,
+              "showName": true,
+              "subViews": [
+                {
+                  "_type": "LabelView",
+                  "_id": "D9arY9jKR8SEvh/E4wii2g",
+                  "_parent": {
+                    "$ref": "Aq0Ca5mxRsqjNSQXnzI9Cw"
+                  },
+                  "left": 495,
+                  "top": 67,
+                  "width": 170,
+                  "height": 30,
+                  "font": "Arial;13;0",
+                  "text": "Customer"
+                }
+              ]
+            },
+            {
+              "_type": "UMLLifelineView",
+              "_id": "MnMt3ADtRHiVF1oiHkG7bQ",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "tGvztON0RD+3rXZ+ThH6cQ"
+              },
+              "left": 912,
+              "top": 18,
+              "width": 230,
+              "height": 1430,
+              "showName": true,
+              "subViews": [
+                {
+                  "_type": "LabelView",
+                  "_id": "XMJyMh2NQwi9hbo5qcV1mw",
+                  "_parent": {
+                    "$ref": "MnMt3ADtRHiVF1oiHkG7bQ"
+                  },
+                  "left": 855,
+                  "top": 67,
+                  "width": 230,
+                  "height": 30,
+                  "font": "Arial;13;0",
+                  "text": "Stock Maintenance System"
+                }
+              ]
+            },
+            {
+              "_type": "UMLLifelineView",
+              "_id": "Qa4fzZ2jRA2ZdXcqfu/v0g",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "Lq5eZ7OcQbKXWJiyQrNPKw"
+              },
+              "left": 1332,
+              "top": 18,
+              "width": 150,
+              "height": 1430,
+              "showName": true,
+              "subViews": [
+                {
+                  "_type": "LabelView",
+                  "_id": "YTtNvM4VQymJDZPxsnXjgw",
+                  "_parent": {
+                    "$ref": "Qa4fzZ2jRA2ZdXcqfu/v0g"
+                  },
+                  "left": 1275,
+                  "top": 67,
+                  "width": 150,
+                  "height": 30,
+                  "font": "Arial;13;0",
+                  "text": "Database"
+                }
+              ]
+            },
+            {
+              "_type": "UMLMessageView",
+              "_id": "3AHhNZNqRZ+DVSp1RJ9DeA",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "NIjLAbNYQ4aVMs/CTjd9UQ"
+              },
+              "tail": {
+                "$ref": "M+QOX7fOT7avTE9QQDL5mw"
+              },
+              "head": {
+                "$ref": "MnMt3ADtRHiVF1oiHkG7bQ"
+              },
+              "points": "130:115;970:115",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "nameLabel": {
+                "$ref": "GyaBEVxbThmTr3XJb9Z51g"
+              },
+              "subViews": [
+                {
+                  "_type": "EdgeLabelView",
+                  "_id": "GyaBEVxbThmTr3XJb9Z51g",
+                  "_parent": {
+                    "$ref": "3AHhNZNqRZ+DVSp1RJ9DeA"
+                  },
+                  "left": 459.8,
+                  "top": 88,
+                  "width": 180.39999999999998,
+                  "height": 22,
+                  "font": "Arial;13;0",
+                  "text": "Login / Authentication",
+                  "hostEdge": {
+                    "$ref": "3AHhNZNqRZ+DVSp1RJ9DeA"
+                  },
+                  "edgePosition": 1,
+                  "distance": 24,
+                  "alpha": -1.5707963267948966
+                }
+              ]
+            },
+            {
+              "_type": "UMLMessageView",
+              "_id": "9gYLdnxETBqAZfWGp1k0zA",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "ZV22i2CHSKKIcpVrzZKtmw"
+              },
+              "tail": {
+                "$ref": "MnMt3ADtRHiVF1oiHkG7bQ"
+              },
+              "head": {
+                "$ref": "Qa4fzZ2jRA2ZdXcqfu/v0g"
+              },
+              "points": "970:175;1390:175",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "nameLabel": {
+                "$ref": "3zKX6POdQ6CwNlxyDRMQng"
+              },
+              "subViews": [
+                {
+                  "_type": "EdgeLabelView",
+                  "_id": "3zKX6POdQ6CwNlxyDRMQng",
+                  "_parent": {
+                    "$ref": "9gYLdnxETBqAZfWGp1k0zA"
+                  },
+                  "left": 1106.2,
+                  "top": 148,
+                  "width": 147.6,
+                  "height": 22,
+                  "font": "Arial;13;0",
+                  "text": "Verify credentials",
+                  "hostEdge": {
+                    "$ref": "9gYLdnxETBqAZfWGp1k0zA"
+                  },
+                  "edgePosition": 1,
+                  "distance": 24,
+                  "alpha": -1.5707963267948966
+                }
+              ]
+            },
+            {
+              "_type": "UMLMessageView",
+              "_id": "ziV388VFTnavZ2t8Xb/6zA",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "z7ZKNY76SkShGSzE0Rz2Fg"
+              },
+              "tail": {
+                "$ref": "Qa4fzZ2jRA2ZdXcqfu/v0g"
+              },
+              "head": {
+                "$ref": "MnMt3ADtRHiVF1oiHkG7bQ"
+              },
+              "points": "1390:230;970:230",
+              "lineStyle": 2,
+              "font": "Arial;13;0",
+              "nameLabel": {
+                "$ref": "T9Uzz+sDShuyg+KmxyLwhA"
+              },
+              "subViews": [
+                {
+                  "_type": "EdgeLabelView",
+                  "_id": "T9Uzz+sDShuyg+KmxyLwhA",
+                  "_parent": {
+                    "$ref": "ziV388VFTnavZ2t8Xb/6zA"
+                  },
+                  "left": 1065.2,
+                  "top": 203,
+                  "width": 229.59999999999997,
+                  "height": 22,
+                  "font": "Arial;13;0",
+                  "text": "Return authentication status",
+                  "hostEdge": {
+                    "$ref": "ziV388VFTnavZ2t8Xb/6zA"
+                  },
+                  "edgePosition": 1,
+                  "distance": 24,
+                  "alpha": -1.5707963267948966
+                }
+              ]
+            },
+            {
+              "_type": "UMLMessageView",
+              "_id": "wmZUKQybSOOZd5yDJ0YkMA",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "rkssBYJrQUOWdtLK6EhCMg"
+              },
+              "tail": {
+                "$ref": "MnMt3ADtRHiVF1oiHkG7bQ"
+              },
+              "head": {
+                "$ref": "M+QOX7fOT7avTE9QQDL5mw"
+              },
+              "points": "970:285;130:285",
+              "lineStyle": 2,
+              "font": "Arial;13;0",
+              "nameLabel": {
+                "$ref": "7ougZiFoT4u7RKpouAEs3Q"
+              },
+              "subViews": [
+                {
+                  "_type": "EdgeLabelView",
+                  "_id": "7ougZiFoT4u7RKpouAEs3Q",
+                  "_parent": {
+                    "$ref": "wmZUKQybSOOZd5yDJ0YkMA"
+                  },
+                  "left": 480.3,
+                  "top": 258,
+                  "width": 139.39999999999998,
+                  "height": 22,
+                  "font": "Arial;13;0",
+                  "text": "Display dashboard",
+                  "hostEdge": {
+                    "$ref": "wmZUKQybSOOZd5yDJ0YkMA"
+                  },
+                  "edgePosition": 1,
+                  "distance": 24,
+                  "alpha": -1.5707963267948966
+                }
+              ]
+            },
+            {
+              "_type": "UMLMessageView",
+              "_id": "G4UZH5VvRzeZOMdWwwdNEQ",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "vii2naUjTN6PgoA2rRDHCg"
+              },
+              "tail": {
+                "$ref": "M+QOX7fOT7avTE9QQDL5mw"
+              },
+              "head": {
+                "$ref": "MnMt3ADtRHiVF1oiHkG7bQ"
+              },
+              "points": "130:345;970:345",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "nameLabel": {
+                "$ref": "Fv5G7/p2SWS96mdEsBBY1w"
+              },
+              "subViews": [
+                {
+                  "_type": "EdgeLabelView",
+                  "_id": "Fv5G7/p2SWS96mdEsBBY1w",
+                  "_parent": {
+                    "$ref": "G4UZH5VvRzeZOMdWwwdNEQ"
+                  },
+                  "left": 451.6,
+                  "top": 318,
+                  "width": 196.79999999999998,
+                  "height": 22,
+                  "font": "Arial;13;0",
+                  "text": "Process customer details",
+                  "hostEdge": {
+                    "$ref": "G4UZH5VvRzeZOMdWwwdNEQ"
+                  },
+                  "edgePosition": 1,
+                  "distance": 24,
+                  "alpha": -1.5707963267948966
+                }
+              ]
+            },
+            {
+              "_type": "UMLMessageView",
+              "_id": "VMRGjLQlRe+lDMxkTo+xXQ",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "S9B2gmSTSvidikpWQuC+fA"
+              },
+              "tail": {
+                "$ref": "M+QOX7fOT7avTE9QQDL5mw"
+              },
+              "head": {
+                "$ref": "MnMt3ADtRHiVF1oiHkG7bQ"
+              },
+              "points": "130:400;970:400",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "nameLabel": {
+                "$ref": "gL+ZFdhsRcKC5G/6LKHnfg"
+              },
+              "subViews": [
+                {
+                  "_type": "EdgeLabelView",
+                  "_id": "gL+ZFdhsRcKC5G/6LKHnfg",
+                  "_parent": {
+                    "$ref": "VMRGjLQlRe+lDMxkTo+xXQ"
+                  },
+                  "left": 459.8,
+                  "top": 373,
+                  "width": 180.39999999999998,
+                  "height": 22,
+                  "font": "Arial;13;0",
+                  "text": "Check customer details",
+                  "hostEdge": {
+                    "$ref": "VMRGjLQlRe+lDMxkTo+xXQ"
+                  },
+                  "edgePosition": 1,
+                  "distance": 24,
+                  "alpha": -1.5707963267948966
+                }
+              ]
+            },
+            {
+              "_type": "UMLMessageView",
+              "_id": "4xSeGA/oTPOy34+SVmwoag",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "fyvhei0qSRGVet/qE7MmYg"
+              },
+              "tail": {
+                "$ref": "MnMt3ADtRHiVF1oiHkG7bQ"
+              },
+              "head": {
+                "$ref": "Qa4fzZ2jRA2ZdXcqfu/v0g"
+              },
+              "points": "970:455;1390:455",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "nameLabel": {
+                "$ref": "Tdku5o+yTGytTVKesJQ8RA"
+              },
+              "subViews": [
+                {
+                  "_type": "EdgeLabelView",
+                  "_id": "Tdku5o+yTGytTVKesJQ8RA",
+                  "_parent": {
+                    "$ref": "4xSeGA/oTPOy34+SVmwoag"
+                  },
+                  "left": 1069.3,
+                  "top": 428,
+                  "width": 221.39999999999998,
+                  "height": 22,
+                  "font": "Arial;13;0",
+                  "text": "Verify customer information",
+                  "hostEdge": {
+                    "$ref": "4xSeGA/oTPOy34+SVmwoag"
+                  },
+                  "edgePosition": 1,
+                  "distance": 24,
+                  "alpha": -1.5707963267948966
+                }
+              ]
+            },
+            {
+              "_type": "UMLMessageView",
+              "_id": "lI3cdmgYTN25RUuyxBhJsg",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "rj0GLyVSR9eG8wEdqV7+TQ"
+              },
+              "tail": {
+                "$ref": "Qa4fzZ2jRA2ZdXcqfu/v0g"
+              },
+              "head": {
+                "$ref": "MnMt3ADtRHiVF1oiHkG7bQ"
+              },
+              "points": "1390:510;970:510",
+              "lineStyle": 2,
+              "font": "Arial;13;0",
+              "nameLabel": {
+                "$ref": "4DHlIXM9T7SsvUnE3w2rRg"
+              },
+              "subViews": [
+                {
+                  "_type": "EdgeLabelView",
+                  "_id": "4DHlIXM9T7SsvUnE3w2rRg",
+                  "_parent": {
+                    "$ref": "lI3cdmgYTN25RUuyxBhJsg"
+                  },
+                  "left": 1089.8,
+                  "top": 483,
+                  "width": 180.39999999999998,
+                  "height": 22,
+                  "font": "Arial;13;0",
+                  "text": "Return customer status",
+                  "hostEdge": {
+                    "$ref": "lI3cdmgYTN25RUuyxBhJsg"
+                  },
+                  "edgePosition": 1,
+                  "distance": 24,
+                  "alpha": -1.5707963267948966
+                }
+              ]
+            },
+            {
+              "_type": "UMLMessageView",
+              "_id": "l85bDpOaQUmoNwCHcWbRxg",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "8PIfTp3NT9mPnxNkMhxSPQ"
+              },
+              "tail": {
+                "$ref": "M+QOX7fOT7avTE9QQDL5mw"
+              },
+              "head": {
+                "$ref": "MnMt3ADtRHiVF1oiHkG7bQ"
+              },
+              "points": "130:570;970:570",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "nameLabel": {
+                "$ref": "6ap33pkoQYiMpNK+P777SQ"
+              },
+              "subViews": [
+                {
+                  "_type": "EdgeLabelView",
+                  "_id": "6ap33pkoQYiMpNK+P777SQ",
+                  "_parent": {
+                    "$ref": "l85bDpOaQUmoNwCHcWbRxg"
+                  },
+                  "left": 455.7,
+                  "top": 543,
+                  "width": 188.6,
+                  "height": 22,
+                  "font": "Arial;13;0",
+                  "text": "Process product details",
+                  "hostEdge": {
+                    "$ref": "l85bDpOaQUmoNwCHcWbRxg"
+                  },
+                  "edgePosition": 1,
+                  "distance": 24,
+                  "alpha": -1.5707963267948966
+                }
+              ]
+            },
+            {
+              "_type": "UMLMessageView",
+              "_id": "noveU5FaQryxdubk+aeksQ",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "HC21ougJTAWSngO8OZUfMw"
+              },
+              "tail": {
+                "$ref": "M+QOX7fOT7avTE9QQDL5mw"
+              },
+              "head": {
+                "$ref": "MnMt3ADtRHiVF1oiHkG7bQ"
+              },
+              "points": "130:625;970:625",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "nameLabel": {
+                "$ref": "r1SrxyMVQY6Yuv1V7e6lKg"
+              },
+              "subViews": [
+                {
+                  "_type": "EdgeLabelView",
+                  "_id": "r1SrxyMVQY6Yuv1V7e6lKg",
+                  "_parent": {
+                    "$ref": "noveU5FaQryxdubk+aeksQ"
+                  },
+                  "left": 480.3,
+                  "top": 598,
+                  "width": 139.39999999999998,
+                  "height": 22,
+                  "font": "Arial;13;0",
+                  "text": "Check expiry date",
+                  "hostEdge": {
+                    "$ref": "noveU5FaQryxdubk+aeksQ"
+                  },
+                  "edgePosition": 1,
+                  "distance": 24,
+                  "alpha": -1.5707963267948966
+                }
+              ]
+            },
+            {
+              "_type": "UMLMessageView",
+              "_id": "e1z6bhZ5SfS2aXZtxJBb4g",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "VhJ07of4QdmHTWayi8PcIA"
+              },
+              "tail": {
+                "$ref": "MnMt3ADtRHiVF1oiHkG7bQ"
+              },
+              "head": {
+                "$ref": "Qa4fzZ2jRA2ZdXcqfu/v0g"
+              },
+              "points": "970:680;1390:680",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "nameLabel": {
+                "$ref": "SGKMsOxFS2uqVsRBxlO+ag"
+              },
+              "subViews": [
+                {
+                  "_type": "EdgeLabelView",
+                  "_id": "SGKMsOxFS2uqVsRBxlO+ag",
+                  "_parent": {
+                    "$ref": "e1z6bhZ5SfS2aXZtxJBb4g"
+                  },
+                  "left": 1081.6,
+                  "top": 653,
+                  "width": 196.79999999999998,
+                  "height": 22,
+                  "font": "Arial;13;0",
+                  "text": "Validate product details",
+                  "hostEdge": {
+                    "$ref": "e1z6bhZ5SfS2aXZtxJBb4g"
+                  },
+                  "edgePosition": 1,
+                  "distance": 24,
+                  "alpha": -1.5707963267948966
+                }
+              ]
+            },
+            {
+              "_type": "UMLMessageView",
+              "_id": "eFqQ8PPcTBGCzWScr9ISnQ",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "tKnZbUD8R4+t60z+K+39dQ"
+              },
+              "tail": {
+                "$ref": "Qa4fzZ2jRA2ZdXcqfu/v0g"
+              },
+              "head": {
+                "$ref": "MnMt3ADtRHiVF1oiHkG7bQ"
+              },
+              "points": "1390:735;970:735",
+              "lineStyle": 2,
+              "font": "Arial;13;0",
+              "nameLabel": {
+                "$ref": "M9X8dwNaSECbJN1MMzE2dg"
+              },
+              "subViews": [
+                {
+                  "_type": "EdgeLabelView",
+                  "_id": "M9X8dwNaSECbJN1MMzE2dg",
+                  "_parent": {
+                    "$ref": "eFqQ8PPcTBGCzWScr9ISnQ"
+                  },
+                  "left": 1093.9,
+                  "top": 708,
+                  "width": 172.2,
+                  "height": 22,
+                  "font": "Arial;13;0",
+                  "text": "Return product status",
+                  "hostEdge": {
+                    "$ref": "eFqQ8PPcTBGCzWScr9ISnQ"
+                  },
+                  "edgePosition": 1,
+                  "distance": 24,
+                  "alpha": -1.5707963267948966
+                }
+              ]
+            },
+            {
+              "_type": "UMLMessageView",
+              "_id": "MiR0xPABQjGXp2jykzkmzw",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "iyJsN/3NSuKQ2VjArrf9Cw"
+              },
+              "tail": {
+                "$ref": "MnMt3ADtRHiVF1oiHkG7bQ"
+              },
+              "head": {
+                "$ref": "M+QOX7fOT7avTE9QQDL5mw"
+              },
+              "points": "970:790;130:790",
+              "lineStyle": 2,
+              "font": "Arial;13;0",
+              "nameLabel": {
+                "$ref": "tte0ofQ1R/S+zzdEDhKmnw"
+              },
+              "subViews": [
+                {
+                  "_type": "EdgeLabelView",
+                  "_id": "tte0ofQ1R/S+zzdEDhKmnw",
+                  "_parent": {
+                    "$ref": "MiR0xPABQjGXp2jykzkmzw"
+                  },
+                  "left": 455.7,
+                  "top": 763,
+                  "width": 188.6,
+                  "height": 22,
+                  "font": "Arial;13;0",
+                  "text": "Confirm product details",
+                  "hostEdge": {
+                    "$ref": "MiR0xPABQjGXp2jykzkmzw"
+                  },
+                  "edgePosition": 1,
+                  "distance": 24,
+                  "alpha": -1.5707963267948966
+                }
+              ]
+            },
+            {
+              "_type": "UMLMessageView",
+              "_id": "xkeo4XS7T3e/vbsHRtYwoQ",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "vuu2UJcJR4iSGS4R7BDP+Q"
+              },
+              "tail": {
+                "$ref": "Aq0Ca5mxRsqjNSQXnzI9Cw"
+              },
+              "head": {
+                "$ref": "MnMt3ADtRHiVF1oiHkG7bQ"
+              },
+              "points": "580:850;970:850",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "nameLabel": {
+                "$ref": "UOTGRPYaR1igeBiXhXJ8QA"
+              },
+              "subViews": [
+                {
+                  "_type": "EdgeLabelView",
+                  "_id": "UOTGRPYaR1igeBiXhXJ8QA",
+                  "_parent": {
+                    "$ref": "xkeo4XS7T3e/vbsHRtYwoQ"
+                  },
+                  "left": 710.0,
+                  "top": 823,
+                  "width": 130,
+                  "height": 22,
+                  "font": "Arial;13;0",
+                  "text": "Browse catalog",
+                  "hostEdge": {
+                    "$ref": "xkeo4XS7T3e/vbsHRtYwoQ"
+                  },
+                  "edgePosition": 1,
+                  "distance": 24,
+                  "alpha": -1.5707963267948966
+                }
+              ]
+            },
+            {
+              "_type": "UMLMessageView",
+              "_id": "+Ei5w/PBQ0CLQhIv477vGw",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "7hy7j04wTei2dHQ23Zzuzw"
+              },
+              "tail": {
+                "$ref": "MnMt3ADtRHiVF1oiHkG7bQ"
+              },
+              "head": {
+                "$ref": "Qa4fzZ2jRA2ZdXcqfu/v0g"
+              },
+              "points": "970:905;1390:905",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "nameLabel": {
+                "$ref": "gpTMaYapSau+kDciNqSVgA"
+              },
+              "subViews": [
+                {
+                  "_type": "EdgeLabelView",
+                  "_id": "gpTMaYapSau+kDciNqSVgA",
+                  "_parent": {
+                    "$ref": "+Ei5w/PBQ0CLQhIv477vGw"
+                  },
+                  "left": 1081.6,
+                  "top": 878,
+                  "width": 196.79999999999998,
+                  "height": 22,
+                  "font": "Arial;13;0",
+                  "text": "Fetch available products",
+                  "hostEdge": {
+                    "$ref": "+Ei5w/PBQ0CLQhIv477vGw"
+                  },
+                  "edgePosition": 1,
+                  "distance": 24,
+                  "alpha": -1.5707963267948966
+                }
+              ]
+            },
+            {
+              "_type": "UMLMessageView",
+              "_id": "utMp/71/Qq6wdD/Pugjdrg",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "42Qhip0hSRWJop04lwBxbg"
+              },
+              "tail": {
+                "$ref": "Qa4fzZ2jRA2ZdXcqfu/v0g"
+              },
+              "head": {
+                "$ref": "MnMt3ADtRHiVF1oiHkG7bQ"
+              },
+              "points": "1390:960;970:960",
+              "lineStyle": 2,
+              "font": "Arial;13;0",
+              "nameLabel": {
+                "$ref": "d0HsRNPdSHqIDsxY8dYLww"
+              },
+              "subViews": [
+                {
+                  "_type": "EdgeLabelView",
+                  "_id": "d0HsRNPdSHqIDsxY8dYLww",
+                  "_parent": {
+                    "$ref": "utMp/71/Qq6wdD/Pugjdrg"
+                  },
+                  "left": 1102.1,
+                  "top": 933,
+                  "width": 155.79999999999998,
+                  "height": 22,
+                  "font": "Arial;13;0",
+                  "text": "Return product list",
+                  "hostEdge": {
+                    "$ref": "utMp/71/Qq6wdD/Pugjdrg"
+                  },
+                  "edgePosition": 1,
+                  "distance": 24,
+                  "alpha": -1.5707963267948966
+                }
+              ]
+            },
+            {
+              "_type": "UMLMessageView",
+              "_id": "0fYDIIFWScmgi8skaLoaHQ",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "DUcNhDnISmuD9CNU8kCWeQ"
+              },
+              "tail": {
+                "$ref": "Aq0Ca5mxRsqjNSQXnzI9Cw"
+              },
+              "head": {
+                "$ref": "MnMt3ADtRHiVF1oiHkG7bQ"
+              },
+              "points": "580:1020;970:1020",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "nameLabel": {
+                "$ref": "bWWMCIdhTB2zhvLr+hlcmg"
+              },
+              "subViews": [
+                {
+                  "_type": "EdgeLabelView",
+                  "_id": "bWWMCIdhTB2zhvLr+hlcmg",
+                  "_parent": {
+                    "$ref": "0fYDIIFWScmgi8skaLoaHQ"
+                  },
+                  "left": 627.4,
+                  "top": 993,
+                  "width": 295.2,
+                  "height": 22,
+                  "font": "Arial;13;0",
+                  "text": "Provide shipping and payment details",
+                  "hostEdge": {
+                    "$ref": "0fYDIIFWScmgi8skaLoaHQ"
+                  },
+                  "edgePosition": 1,
+                  "distance": 24,
+                  "alpha": -1.5707963267948966
+                }
+              ]
+            },
+            {
+              "_type": "UMLMessageView",
+              "_id": "r6MLZZqRTD2wuWHuvgyyKg",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "0LopOEO5Qgqba4/0Nr8bqw"
+              },
+              "tail": {
+                "$ref": "MnMt3ADtRHiVF1oiHkG7bQ"
+              },
+              "head": {
+                "$ref": "Qa4fzZ2jRA2ZdXcqfu/v0g"
+              },
+              "points": "970:1075;1390:1075",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "nameLabel": {
+                "$ref": "xrIVHA9xSq202tcaw2OY6g"
+              },
+              "subViews": [
+                {
+                  "_type": "EdgeLabelView",
+                  "_id": "xrIVHA9xSq202tcaw2OY6g",
+                  "_parent": {
+                    "$ref": "r6MLZZqRTD2wuWHuvgyyKg"
+                  },
+                  "left": 1106.2,
+                  "top": 1048,
+                  "width": 147.6,
+                  "height": 22,
+                  "font": "Arial;13;0",
+                  "text": "Save order details",
+                  "hostEdge": {
+                    "$ref": "r6MLZZqRTD2wuWHuvgyyKg"
+                  },
+                  "edgePosition": 1,
+                  "distance": 24,
+                  "alpha": -1.5707963267948966
+                }
+              ]
+            },
+            {
+              "_type": "UMLMessageView",
+              "_id": "bEZL4jVYRj+I5WydMqsUYw",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "Uu7G27VdT92OrY8LqktydA"
+              },
+              "tail": {
+                "$ref": "Qa4fzZ2jRA2ZdXcqfu/v0g"
+              },
+              "head": {
+                "$ref": "MnMt3ADtRHiVF1oiHkG7bQ"
+              },
+              "points": "1390:1130;970:1130",
+              "lineStyle": 2,
+              "font": "Arial;13;0",
+              "nameLabel": {
+                "$ref": "lLDeiDiuRbGxMfKQz5PGhg"
+              },
+              "subViews": [
+                {
+                  "_type": "EdgeLabelView",
+                  "_id": "lLDeiDiuRbGxMfKQz5PGhg",
+                  "_parent": {
+                    "$ref": "bEZL4jVYRj+I5WydMqsUYw"
+                  },
+                  "left": 1115.0,
+                  "top": 1103,
+                  "width": 130,
+                  "height": 22,
+                  "font": "Arial;13;0",
+                  "text": "Confirm order",
+                  "hostEdge": {
+                    "$ref": "bEZL4jVYRj+I5WydMqsUYw"
+                  },
+                  "edgePosition": 1,
+                  "distance": 24,
+                  "alpha": -1.5707963267948966
+                }
+              ]
+            },
+            {
+              "_type": "UMLMessageView",
+              "_id": "N4YU/XfAQuGG2JpVBkquog",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "CCkaIcyFSuC5Q7GoR+sGEA"
+              },
+              "tail": {
+                "$ref": "MnMt3ADtRHiVF1oiHkG7bQ"
+              },
+              "head": {
+                "$ref": "Aq0Ca5mxRsqjNSQXnzI9Cw"
+              },
+              "points": "970:1185;580:1185",
+              "lineStyle": 2,
+              "font": "Arial;13;0",
+              "nameLabel": {
+                "$ref": "fTKc7nipQYWlNWH5EA5izQ"
+              },
+              "subViews": [
+                {
+                  "_type": "EdgeLabelView",
+                  "_id": "fTKc7nipQYWlNWH5EA5izQ",
+                  "_parent": {
+                    "$ref": "N4YU/XfAQuGG2JpVBkquog"
+                  },
+                  "left": 668.4,
+                  "top": 1158,
+                  "width": 213.2,
+                  "height": 22,
+                  "font": "Arial;13;0",
+                  "text": "Display order confirmation",
+                  "hostEdge": {
+                    "$ref": "N4YU/XfAQuGG2JpVBkquog"
+                  },
+                  "edgePosition": 1,
+                  "distance": 24,
+                  "alpha": -1.5707963267948966
+                }
+              ]
+            },
+            {
+              "_type": "UMLMessageView",
+              "_id": "SgzZhytdQpm27uMKDqddFQ",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "5HdhCsFhRfu/AGi58JGSEA"
+              },
+              "tail": {
+                "$ref": "a9Tsqm6KTqSiziCvw6t6zg"
+              },
+              "head": {
+                "$ref": "MnMt3ADtRHiVF1oiHkG7bQ"
+              },
+              "points": "355:1245;970:1245",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "nameLabel": {
+                "$ref": "YKvWbqWcTx+4wSyF78sM1A"
+              },
+              "subViews": [
+                {
+                  "_type": "EdgeLabelView",
+                  "_id": "YKvWbqWcTx+4wSyF78sM1A",
+                  "_parent": {
+                    "$ref": "SgzZhytdQpm27uMKDqddFQ"
+                  },
+                  "left": 596.9,
+                  "top": 1218,
+                  "width": 131.2,
+                  "height": 22,
+                  "font": "Arial;13;0",
+                  "text": "Add to inventory",
+                  "hostEdge": {
+                    "$ref": "SgzZhytdQpm27uMKDqddFQ"
+                  },
+                  "edgePosition": 1,
+                  "distance": 24,
+                  "alpha": -1.5707963267948966
+                }
+              ]
+            },
+            {
+              "_type": "UMLMessageView",
+              "_id": "XtRKz2+bQLONTGJNtWpO7w",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "PTiE5T0LQh2D0gFQBccoyw"
+              },
+              "tail": {
+                "$ref": "a9Tsqm6KTqSiziCvw6t6zg"
+              },
+              "head": {
+                "$ref": "MnMt3ADtRHiVF1oiHkG7bQ"
+              },
+              "points": "355:1300;970:1300",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "nameLabel": {
+                "$ref": "QdtGeIsBQnunOOTDMzKTMg"
+              },
+              "subViews": [
+                {
+                  "_type": "EdgeLabelView",
+                  "_id": "QdtGeIsBQnunOOTDMzKTMg",
+                  "_parent": {
+                    "$ref": "XtRKz2+bQLONTGJNtWpO7w"
+                  },
+                  "left": 572.3,
+                  "top": 1273,
+                  "width": 180.39999999999998,
+                  "height": 22,
+                  "font": "Arial;13;0",
+                  "text": "Check flagged products",
+                  "hostEdge": {
+                    "$ref": "XtRKz2+bQLONTGJNtWpO7w"
+                  },
+                  "edgePosition": 1,
+                  "distance": 24,
+                  "alpha": -1.5707963267948966
+                }
+              ]
+            },
+            {
+              "_type": "UMLMessageView",
+              "_id": "DZ/ezvnDRkyRWmO+a56e/w",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "ugkfMwhOR3i8XPtXOMQVSA"
+              },
+              "tail": {
+                "$ref": "MnMt3ADtRHiVF1oiHkG7bQ"
+              },
+              "head": {
+                "$ref": "Qa4fzZ2jRA2ZdXcqfu/v0g"
+              },
+              "points": "970:1355;1390:1355",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "nameLabel": {
+                "$ref": "BxfFZ0kMSvG9p7wG5NY9zQ"
+              },
+              "subViews": [
+                {
+                  "_type": "EdgeLabelView",
+                  "_id": "BxfFZ0kMSvG9p7wG5NY9zQ",
+                  "_parent": {
+                    "$ref": "DZ/ezvnDRkyRWmO+a56e/w"
+                  },
+                  "left": 1007.8,
+                  "top": 1328,
+                  "width": 344.4,
+                  "height": 22,
+                  "font": "Arial;13;0",
+                  "text": "Update inventory / Delete expired products",
+                  "hostEdge": {
+                    "$ref": "DZ/ezvnDRkyRWmO+a56e/w"
+                  },
+                  "edgePosition": 1,
+                  "distance": 24,
+                  "alpha": -1.5707963267948966
+                }
+              ]
+            },
+            {
+              "_type": "UMLMessageView",
+              "_id": "Amb73M3fTAGtUNW9Xi+f5g",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "TVLkWfiDRkmh+xIN2LBWCg"
+              },
+              "tail": {
+                "$ref": "Qa4fzZ2jRA2ZdXcqfu/v0g"
+              },
+              "head": {
+                "$ref": "MnMt3ADtRHiVF1oiHkG7bQ"
+              },
+              "points": "1390:1410;970:1410",
+              "lineStyle": 2,
+              "font": "Arial;13;0",
+              "nameLabel": {
+                "$ref": "P+N/HJ1pRZeDnFxuKWPHoA"
+              },
+              "subViews": [
+                {
+                  "_type": "EdgeLabelView",
+                  "_id": "P+N/HJ1pRZeDnFxuKWPHoA",
+                  "_parent": {
+                    "$ref": "Amb73M3fTAGtUNW9Xi+f5g"
+                  },
+                  "left": 1098.0,
+                  "top": 1383,
+                  "width": 164.0,
+                  "height": 22,
+                  "font": "Arial;13;0",
+                  "text": "Return update status",
+                  "hostEdge": {
+                    "$ref": "Amb73M3fTAGtUNW9Xi+f5g"
+                  },
+                  "edgePosition": 1,
+                  "distance": 24,
+                  "alpha": -1.5707963267948966
+                }
+              ]
+            },
+            {
+              "_type": "UMLMessageView",
+              "_id": "X98M8KthQCifTDy4TIRthg",
+              "_parent": {
+                "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+              },
+              "model": {
+                "$ref": "Oc2POkdmS5+VlwkztURtIQ"
+              },
+              "tail": {
+                "$ref": "MnMt3ADtRHiVF1oiHkG7bQ"
+              },
+              "head": {
+                "$ref": "a9Tsqm6KTqSiziCvw6t6zg"
+              },
+              "points": "970:1460;355:1460",
+              "lineStyle": 2,
+              "font": "Arial;13;0",
+              "nameLabel": {
+                "$ref": "kT+LRGqVR+ClKr7FWuzoGw"
+              },
+              "subViews": [
+                {
+                  "_type": "EdgeLabelView",
+                  "_id": "kT+LRGqVR+ClKr7FWuzoGw",
+                  "_parent": {
+                    "$ref": "X98M8KthQCifTDy4TIRthg"
+                  },
+                  "left": 597.5,
+                  "top": 1433,
+                  "width": 130,
+                  "height": 22,
+                  "font": "Arial;13;0",
+                  "text": "Confirm changes",
+                  "hostEdge": {
+                    "$ref": "X98M8KthQCifTDy4TIRthg"
+                  },
+                  "edgePosition": 1,
+                  "distance": 24,
+                  "alpha": -1.5707963267948966
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "$ref": "fmG3vS/GRb6AwjsbyjkOaw"
+    }
+  ]
+}
